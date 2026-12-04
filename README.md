@@ -1,6 +1,7 @@
 # S# Language Interpreter
 
-![S# Logo](logos/s-sharp.svg)
+<img width="283" height="322" alt="256x256" src="https://github.com/user-attachments/assets/e83b7c85-ae79-4729-8668-02eee2b69be1" />
+
 
 **S#** (pronounced "S-sharp") is an educational programming language designed with the philosophy: **"Scratch in text form"**.
 
